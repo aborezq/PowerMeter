@@ -37,12 +37,12 @@
 
 ## دقة الأرقام
 
-المعالج وكرت الشاشة بينقاسوا من الجهاز نفسه. باقي القطع تقدير، وبتصير أدق:
+المعالج وكرت الشاشة بينقاسوا من الجهاز نفسه، إذا الجهاز بيعطي قراءتهم. باقي القطع تقدير، وبتصير أدق:
 
 - **باللابتوب:** من البطارية، كل ما اشتغل عليها دقيقتين ونص أو أكتر.
 - **بأي جهاز:** بمقياس واط على الفيش.
 
-جنب كل رقم مكتوب إذا هو "مقاس" أو "تقدير".
+ضياع الشاحن أو الباور تقدير، إلا إذا انقاس بمقياس واط على الفيش. والبرنامج بيبيّن أي رقم مقاس وأي رقم تقدير، وبشكل الفاتورة كلمة "تقدير" مطبوعة بسطر الرقم نفسه.
 
 ## الخصوصية
 
@@ -99,12 +99,12 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 
 ## How accurate it is
 
-The processor and graphics card are measured by the machine itself. The other parts start as estimates and become more exact:
+The processor and graphics card are measured by the machine itself, when it reports them. The other parts start as estimates and become more exact:
 
 - **On a laptop:** from the battery, whenever it runs on battery for two and a half minutes or more.
 - **On any computer:** with a plug-in power meter.
 
-Every figure is labelled "measured" or "estimate".
+The charger's or power supply's loss is an estimate unless it was measured with a plug-in power meter. The program shows which figures are measured and which are estimates; in the Receipt look, "estimate" is printed on the figure's own line.
 
 ## Privacy
 
