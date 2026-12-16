@@ -26,6 +26,7 @@
 ## شو فيه
 
 - السحب هلأ بالواط، وتكلفة اليوم وآخر 7 أيام والشهر، والمتوقع لآخره.
+- عدّاد وقت لكل جلسة: كم صارله الجهاز شغّال من لما فتح البرنامج مع ويندوز، بدون وقت النوم، وكم كلّفت. ومجموع الوقت والجلسات بتقرير الشهر.
 - صرف المعالج وكرت الشاشة وحرارتهم.
 - 5 أشكال: السيارة، والألوان، والبلاطات، وعدّاد البيت، والفاتورة. وداكن أو فاتح أو زي النظام، وعربي أو إنجليزي، و12 عملة.
 - شريط صغير فوق كل البرامج.
@@ -90,6 +91,7 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 ## What it does
 
 - The draw right now in watts, the cost today, over the last 7 days and this month, and what the month is heading for.
+- A time counter for each session: how long the machine has been on since the program started with Windows, not counting time asleep, and what it has cost. The month's report adds up the time and the sessions.
 - What the processor and graphics card draw, and how hot they are.
 - Five looks: car dial, colour, tiles, meter and receipt; dark, light or system theme; Arabic or English; 12 currencies.
 - A small strip that stays on top of other windows.
