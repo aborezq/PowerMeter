@@ -4,7 +4,7 @@
 
 عدّاد كهربا لكمبيوترك: بيقيس كم واط بيسحب الجهاز هلأ، وبيحسب كم بيكلّف باليوم والأسبوع والشهر.
 
-تطوير **محمد عوض** · [LinkedIn](https://www.linkedin.com/in/mohammed-r-awad-11a697411/)
+تطوير **م. محمد عوض** · [LinkedIn](https://www.linkedin.com/in/mohammed-r-awad-11a697411/)
 
 ### [⬇️ تحميل ملف التنصيب](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter-Setup.msi)
 
@@ -12,7 +12,7 @@
 
 بدون تنصيب: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter.zip). بينفك وبيشتغل على طول.
 
-![الأشكال الأربعة](images/looks-ar.png)
+![الأشكال الخمسة](images/looks-ar.png)
 
 ## التنصيب
 
@@ -27,7 +27,7 @@
 
 - السحب هلأ بالواط، وتكلفة اليوم وآخر 7 أيام والشهر، والمتوقع لآخره.
 - صرف المعالج وكرت الشاشة وحرارتهم.
-- 4 أشكال، وداكن أو فاتح أو زي النظام، وعربي أو إنجليزي، و12 عملة.
+- 5 أشكال: السيارة، والألوان، والبلاطات، وعدّاد البيت، والفاتورة. وداكن أو فاتح أو زي النظام، وعربي أو إنجليزي، و12 عملة.
 - شريط صغير فوق كل البرامج.
 - ملخص لكل يوم ساعة بساعة، وتقرير PDF لكل شهر.
 - تنبيه لما تكلفة اليوم أو الحرارة توصل حد معيّن.
@@ -76,7 +76,7 @@ For any laptop or desktop with Windows 10 or 11. `.msi` is Windows' ordinary ins
 
 Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter.zip). Unzip and run.
 
-![The four looks](images/looks-en.png)
+![The five looks](images/looks-en.png)
 
 ## Installing
 
@@ -91,7 +91,7 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 
 - The draw right now in watts, the cost today, over the last 7 days and this month, and what the month is heading for.
 - What the processor and graphics card draw, and how hot they are.
-- Four looks; dark, light or system theme; Arabic or English; 12 currencies.
+- Five looks: car dial, colour, tiles, meter and receipt; dark, light or system theme; Arabic or English; 12 currencies.
 - A small strip that stays on top of other windows.
 - A summary of each day, hour by hour, and a PDF report for any month.
 - An alert when today's cost or the temperature reaches a limit.
