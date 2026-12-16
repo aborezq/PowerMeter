@@ -36,11 +36,16 @@
 
 ![الشريط الصغير](images/strip.png)
 
+## ليش العدّاد بيكمل لما ينفصل الشاحن؟
+
+لأنه كهربا البطارية مش ببلاش: حقها اندفع من الفيش وقت الشحن. البرنامج بيحسبها وقت ما تنصرف، ومش وقت الشحن، عشان ما تنحسب مرتين. وهيك بتنحسب حتى لو انشحن اللابتوب وهو مطفي.
+
 ## دقة الأرقام
 
 المعالج وكرت الشاشة بينقاسوا من الجهاز نفسه، إذا الجهاز بيعطي قراءتهم. باقي القطع تقدير، وبتصير أدق:
 
 - **باللابتوب:** من البطارية، كل ما اشتغل عليها دقيقتين ونص أو أكتر.
+- **بالـ PC:** الشاشة الخارجية بواط موديلها إذا معروف، من بيانات ENERGY STAR العامة الموجودة جوّا البرنامج، وإلا بالعادي لحجمها. وبتتبع سطوعها إذا الشاشة بتعطيه. وخسارة الباور سبلاي حسب الحمل، إذا انكتبت قدرته وشهادة 80 PLUS بصفحة القطع.
 - **بأي جهاز:** بمقياس واط على الفيش.
 
 ضياع الشاحن أو الباور تقدير، إلا إذا انقاس بمقياس واط على الفيش. والبرنامج بيبيّن أي رقم مقاس وأي رقم تقدير، وبشكل الفاتورة كلمة "تقدير" مطبوعة بسطر الرقم نفسه.
@@ -99,11 +104,16 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 - An alert when today's cost or the temperature reaches a limit.
 - Precise calibration: on battery for laptops, and with a plug-in power meter for any computer.
 
+## Why does the meter go on when the charger comes out?
+
+Because the battery's power is not free: it was paid for at the wall while charging. The program counts it as it is used, not while charging, so nothing is counted twice. That way it is counted even if the laptop was charged while switched off.
+
 ## How accurate it is
 
 The processor and graphics card are measured by the machine itself, when it reports them. The other parts start as estimates and become more exact:
 
 - **On a laptop:** from the battery, whenever it runs on battery for two and a half minutes or more.
+- **On a desktop:** a separate screen goes by its model's watts where known, from ENERGY STAR's public data built into the program, and otherwise by the usual for its size. It follows the screen's brightness when the screen reports it. The power supply's loss follows the load once its watts and 80 PLUS badge are entered on the parts page.
 - **On any computer:** with a plug-in power meter.
 
 The charger's or power supply's loss is an estimate unless it was measured with a plug-in power meter. The program shows which figures are measured and which are estimates; in the Receipt look, "estimate" is printed on the figure's own line.
