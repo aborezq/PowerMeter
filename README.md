@@ -1,0 +1,115 @@
+# PowerMeter
+
+[English below](#english)
+
+عدّاد كهربا لكمبيوترك: بيقيس كم واط بيسحب الجهاز هلأ، وبيحسب كم بيكلّف باليوم والأسبوع والشهر.
+
+تطوير **محمد عوض** · [LinkedIn](https://www.linkedin.com/in/mohammed-r-awad-11a697411/)
+
+### [⬇️ تحميل ملف التنصيب](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter-Setup.msi)
+
+![الأشكال الأربعة](images/looks-ar.png)
+
+## التنصيب
+
+1. تحميل `PowerMeter-Setup.msi` من الرابط فوق، أو من [صفحة الإصدارات](https://github.com/aborezq/PowerMeter/releases/latest).
+2. دبل كليك عليه. ما بده صلاحيات أدمن ولا إنترنت.
+3. ويندوز ممكن يطلّع "Windows protected your PC"، لأنه الملف جديد ومش موقّع بشهادة مدفوعة. الحل: **More info** وبعدها **Run anyway**.
+4. البرنامج بيفتح لحاله، وبيمشي معك بخطوات أول تشغيل: الشكل، وفحص الجهاز، وسعر الكيلو.
+
+**بيشتغل على:** ويندوز 10 (تحديث 1607 وفوق) وويندوز 11، لابتوب أو PC.
+
+## شو فيه
+
+- السحب هلأ بالواط، وتكلفة اليوم وآخر 7 أيام والشهر، والمتوقع لآخره.
+- صرف المعالج وكرت الشاشة وحرارتهم.
+- 4 أشكال، وداكن أو فاتح أو زي النظام، وعربي أو إنجليزي، و12 عملة.
+- شريط صغير فوق كل البرامج.
+- ملخص لكل يوم ساعة بساعة، وتقرير PDF لكل شهر.
+- تنبيه لما تكلفة اليوم أو الحرارة توصل حد معيّن.
+- معايرة دقيقة: على البطارية للابتوب، وبمقياس واط على الفيش لأي جهاز.
+
+![الشريط الصغير](images/strip.png)
+
+## دقة الأرقام
+
+المعالج وكرت الشاشة بينقاسوا من الجهاز نفسه. باقي القطع تقدير، وبتصير أدق:
+
+- **باللابتوب:** من البطارية، كل ما اشتغل عليها دقيقتين ونص أو أكتر.
+- **بأي جهاز:** بمقياس واط على الفيش.
+
+جنب كل رقم مكتوب إذا هو "مقاس" أو "تقدير".
+
+## الخصوصية
+
+كل إشي بيضل على جهازك. البرنامج ما بيتصل بالإنترنت، والسجل بمجلد `%LOCALAPPDATA%\PowerMeter`.
+
+## التحديث والإزالة
+
+- **التحديث:** النسخة الجديدة بتتنصّب فوق القديمة، والسجل بيضل.
+- **الإزالة:** من Installed apps بإعدادات ويندوز. السجل بيضل لحد ما ينمسح باليد.
+
+## ملاحظات
+
+- البرنامج جديد ولسا ما انجرب على أجهزة كتير. أي مشكلة أو فكرة بتنحكى هون بـ [Issues](https://github.com/aborezq/PowerMeter/issues)، أو على LinkedIn.
+- برامج الحماية ممكن تسأل عنه أول مرة، لأنه جديد ومش موقّع.
+
+مجاني للاستعمال. © 2026 محمد عوض.
+
+---
+
+<a id="english"></a>
+
+# PowerMeter
+
+An electricity meter for your PC. It measures how many watts the machine is drawing right now, and works out what that costs per day, week and month.
+
+Developed by **Mohammed Awad** · [LinkedIn](https://www.linkedin.com/in/mohammed-r-awad-11a697411/)
+
+### [⬇️ Download the installer](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter-Setup.msi)
+
+![The four looks](images/looks-en.png)
+
+## Installing
+
+1. Download `PowerMeter-Setup.msi` from the link above, or from the [releases page](https://github.com/aborezq/PowerMeter/releases/latest).
+2. Double-click it. It needs no administrator rights and no internet.
+3. Windows may show "Windows protected your PC", because the file is new and not signed with a paid certificate. Choose **More info**, then **Run anyway**.
+4. The program opens by itself and walks you through the first run: the look, a check of the machine, and your price per kWh.
+
+**Runs on:** Windows 10 (version 1607 or later) and Windows 11, laptop or desktop.
+
+## What it does
+
+- The draw right now in watts, the cost today, over the last 7 days and this month, and what the month is heading for.
+- What the processor and graphics card draw, and how hot they are.
+- Four looks; dark, light or system theme; Arabic or English; 12 currencies.
+- A small strip that stays on top of other windows.
+- A summary of each day, hour by hour, and a PDF report for any month.
+- An alert when today's cost or the temperature reaches a limit.
+- Precise calibration: on battery for laptops, and with a plug-in power meter for any computer.
+
+## How accurate it is
+
+The processor and graphics card are measured by the machine itself. The other parts start as estimates and become more exact:
+
+- **On a laptop:** from the battery, whenever it runs on battery for two and a half minutes or more.
+- **On any computer:** with a plug-in power meter.
+
+Every figure is labelled "measured" or "estimate".
+
+## Privacy
+
+Everything stays on your computer. The program never connects to the internet, and the record is kept in `%LOCALAPPDATA%\PowerMeter`.
+
+## Updating and removing
+
+- **Updating:** install the new version over the old one. The record stays.
+- **Removing:** from Installed apps in Windows Settings. The record stays until you delete it.
+
+## Notes
+
+- The program is new and has not been tried on many machines yet. Problems and ideas are welcome in [Issues](https://github.com/aborezq/PowerMeter/issues), or on LinkedIn.
+- Security software may ask about it the first time, because it is new and unsigned.
+
+Free to use. © 2026 Mohammed Awad.
