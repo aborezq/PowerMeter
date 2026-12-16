@@ -8,6 +8,10 @@
 
 ### [⬇️ تحميل ملف التنصيب](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter-Setup.msi)
 
+لأي لابتوب أو كمبيوتر بويندوز 10 أو 11. صيغة `.msi` هي صيغة التنصيب العادية بويندوز، ومش خاصة بأجهزة MSI.
+
+بدون تنصيب: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter.zip). بينفك وبيشتغل على طول.
+
 ![الأشكال الأربعة](images/looks-ar.png)
 
 ## التنصيب
@@ -67,6 +71,10 @@ An electricity meter for your PC. It measures how many watts the machine is draw
 Developed by **Mohammed Awad** · [LinkedIn](https://www.linkedin.com/in/mohammed-r-awad-11a697411/)
 
 ### [⬇️ Download the installer](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter-Setup.msi)
+
+For any laptop or desktop with Windows 10 or 11. `.msi` is Windows' ordinary installer format and has nothing to do with MSI computers.
+
+Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/releases/latest/download/PowerMeter.zip). Unzip and run.
 
 ![The four looks](images/looks-en.png)
 
