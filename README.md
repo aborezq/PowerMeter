@@ -28,6 +28,9 @@
 - السحب هلأ بالواط، وتكلفة اليوم وآخر 7 أيام والشهر، والمتوقع لآخره.
 - عدّاد وقت لكل جلسة: كم صارله الجهاز شغّال من لما فتح البرنامج مع ويندوز، بدون وقت النوم، وكم كلّفت. ومجموع الوقت والجلسات بتقرير الشهر.
 - صرف المعالج وكرت الشاشة وحرارتهم.
+- أكتر البرامج صرفاً: البرنامج اللي ساحب أكتر شي هلأ، وصفحة فيها كل البرامج: هلأ بالواط، واليوم والشهر بوقت التشغيل والتكلفة.
+- تصدير البرامج لـ Excel: لوحة فيها الأرقام وتلات رسوم، وجداول فيها فلاتر، لليوم أو لأي شهر.
+- تنبيه لما تنزل نسخة جديدة.
 - 5 أشكال: السيارة، والألوان، والبلاطات، وعدّاد البيت، والفاتورة. وداكن أو فاتح أو زي النظام، وعربي أو إنجليزي، و12 عملة.
 - شريط صغير فوق كل البرامج.
 - ملخص لكل يوم ساعة بساعة، وتقرير PDF لكل شهر.
@@ -50,9 +53,11 @@
 
 ضياع الشاحن أو الباور تقدير، إلا إذا انقاس بمقياس واط على الفيش. والبرنامج بيبيّن أي رقم مقاس وأي رقم تقدير، وبشكل الفاتورة كلمة "تقدير" مطبوعة بسطر الرقم نفسه.
 
+رقم كل برنامج تقدير: نصيبه من شغل المعالج وكرت الشاشة.
+
 ## الخصوصية
 
-كل إشي بيضل على جهازك. البرنامج ما بيتصل بالإنترنت، والسجل بمجلد `%LOCALAPPDATA%\PowerMeter`.
+كل إشي بيضل على جهازك، والسجل بمجلد `%LOCALAPPDATA%\PowerMeter`. البرنامج ما بيتصل بالإنترنت إلا مرة باليوم ليشوف إذا في نسخة جديدة، وما بيبعت إشي من السجل. وهاد بينطفى من الإعدادات.
 
 ## التحديث والإزالة
 
@@ -98,6 +103,9 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 - The draw right now in watts, the cost today, over the last 7 days and this month, and what the month is heading for.
 - A time counter for each session: how long the machine has been on since the program started with Windows, not counting time asleep, and what it has cost. The month's report adds up the time and the sessions.
 - What the processor and graphics card draw, and how hot they are.
+- The programs that draw most: the top one right now, and a page with every program: now in watts, and today and this month with the time each ran and its cost.
+- Export the programs to Excel: a dashboard with the main figures and three charts, and tables with filters, for today or any month.
+- A notice when a new version is out.
 - Five looks: car dial, colour, tiles, meter and receipt; dark, light or system theme; Arabic or English; 12 currencies.
 - A small strip that stays on top of other windows.
 - A summary of each day, hour by hour, and a PDF report for any month.
@@ -118,9 +126,11 @@ The processor and graphics card are measured by the machine itself, when it repo
 
 The charger's or power supply's loss is an estimate unless it was measured with a plug-in power meter. The program shows which figures are measured and which are estimates; in the Receipt look, "estimate" is printed on the figure's own line.
 
+Each program's figure is an estimate: its share of the processor's and graphics card's work.
+
 ## Privacy
 
-Everything stays on your computer. The program never connects to the internet, and the record is kept in `%LOCALAPPDATA%\PowerMeter`.
+Everything stays on your computer, and the record is kept in `%LOCALAPPDATA%\PowerMeter`. The program goes online only once a day, to see whether a new version is out, and sends nothing from the record. This can be switched off in Settings.
 
 ## Updating and removing
 
