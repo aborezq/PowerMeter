@@ -26,7 +26,7 @@
 ## شو فيه
 
 - السحب هلأ بالواط، وتكلفة اليوم وآخر 7 أيام والشهر، والمتوقع لآخره.
-- عدّاد وقت لكل جلسة: كم صارله الجهاز شغّال من لما فتح البرنامج مع ويندوز، بدون وقت النوم، وكم كلّفت. ومجموع الوقت والجلسات بتقرير الشهر.
+- عدّاد وقت لكل جلسة: كم صارله الجهاز شغّال من لما اشتغل، أو صحي من نوم أطول من 5 دقايق، وكم كلّفت. ومجموع الوقت والجلسات بتقرير الشهر.
 - صرف المعالج وكرت الشاشة وحرارتهم.
 - أكتر البرامج صرفاً: البرنامج اللي ساحب أكتر شي هلأ، وصفحة فيها كل البرامج: هلأ بالواط، واليوم والشهر بوقت التشغيل والتكلفة.
 - تصدير البرامج لـ Excel: لوحة فيها الأرقام وتلات رسوم، وجداول فيها فلاتر، لليوم أو لأي شهر.
@@ -43,6 +43,8 @@
 
 لأنه كهربا البطارية مش ببلاش: حقها اندفع من الفيش وقت الشحن. البرنامج بيحسبها وقت ما تنصرف، ومش وقت الشحن، عشان ما تنحسب مرتين. وهيك بتنحسب حتى لو انشحن اللابتوب وهو مطفي.
 
+واللابتوب وهو نايم كمان بيصرف شوي، والبرنامج بيحسبه لما يصحى: على البطارية من البطارية نفسها، وعلى الشاحن تقدير حسب اللي صرفه وهو نايم على البطارية. وبيطلع بصفحة البرامج بسطر "منهم وهو نايم".
+
 ## دقة الأرقام
 
 المعالج وكرت الشاشة بينقاسوا من الجهاز نفسه، إذا الجهاز بيعطي قراءتهم. باقي القطع تقدير، وبتصير أدق:
@@ -51,7 +53,7 @@
 - **بالـ PC:** الشاشة الخارجية بواط موديلها إذا معروف، من بيانات ENERGY STAR العامة الموجودة جوّا البرنامج، وإلا بالعادي لحجمها. وبتتبع سطوعها إذا الشاشة بتعطيه. وخسارة الباور سبلاي حسب الحمل، إذا انكتبت قدرته وشهادة 80 PLUS بصفحة القطع.
 - **بأي جهاز:** بمقياس واط على الفيش.
 
-ضياع الشاحن أو الباور تقدير، إلا إذا انقاس بمقياس واط على الفيش. والبرنامج بيبيّن أي رقم مقاس وأي رقم تقدير، وبشكل الفاتورة كلمة "تقدير" مطبوعة بسطر الرقم نفسه.
+ضياع الشاحن أو الباور تقدير، إلا إذا انقاس بمقياس واط على الفيش. والبرنامج بيبيّن أي رقم مقاس وأي رقم تقدير، وبشكل الفاتورة كلمة "تقدير" مطبوعة بسطر المعالج وكرت الشاشة وباقي القطع لما يكونوا تقدير.
 
 رقم كل برنامج تقدير: نصيبه من شغل المعالج وكرت الشاشة.
 
@@ -101,7 +103,7 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 ## What it does
 
 - The draw right now in watts, the cost today, over the last 7 days and this month, and what the month is heading for.
-- A time counter for each session: how long the machine has been on since the program started with Windows, not counting time asleep, and what it has cost. The month's report adds up the time and the sessions.
+- A time counter for each session: how long the machine has been on since it started, or woke from a sleep of more than five minutes, and what that has cost. The month's report adds up the time and the sessions.
 - What the processor and graphics card draw, and how hot they are.
 - The programs that draw most: the top one right now, and a page with every program: now in watts, and today and this month with the time each ran and its cost.
 - Export the programs to Excel: a dashboard with the main figures and three charts, and tables with filters, for today or any month.
@@ -116,6 +118,8 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 
 Because the battery's power is not free: it was paid for at the wall while charging. The program counts it as it is used, not while charging, so nothing is counted twice. That way it is counted even if the laptop was charged while switched off.
 
+A laptop draws a little while asleep too, and the program counts it when the laptop wakes: on battery from the battery itself, and on the charger as an estimate from what it drew asleep on battery. It shows on the Programs page as Of which asleep.
+
 ## How accurate it is
 
 The processor and graphics card are measured by the machine itself, when it reports them. The other parts start as estimates and become more exact:
@@ -124,7 +128,7 @@ The processor and graphics card are measured by the machine itself, when it repo
 - **On a desktop:** a separate screen goes by its model's watts where known, from ENERGY STAR's public data built into the program, and otherwise by the usual for its size. It follows the screen's brightness when the screen reports it. The power supply's loss follows the load once its watts and 80 PLUS badge are entered on the parts page.
 - **On any computer:** with a plug-in power meter.
 
-The charger's or power supply's loss is an estimate unless it was measured with a plug-in power meter. The program shows which figures are measured and which are estimates; in the Receipt look, "estimate" is printed on the figure's own line.
+The charger's or power supply's loss is an estimate unless it was measured with a plug-in power meter. The program shows which figures are measured and which are estimates; in the Receipt look, "estimate" is printed on the processor's, graphics card's and other parts' lines when they are estimates.
 
 Each program's figure is an estimate: its share of the processor's and graphics card's work.
 
