@@ -59,7 +59,7 @@
 
 ## الخصوصية
 
-يبقى كل شيء على الجهاز، والسجل في المجلد `%LOCALAPPDATA%\PowerMeter`. ولا يتصل البرنامج بالإنترنت إلا مرة في اليوم ليعرف إن صدرت نسخة جديدة، ولا يُرسل شيئًا من السجل. ويمكن إيقاف ذلك من الإعدادات.
+يبقى كل شيء على الجهاز، والسجل في المجلد `%LOCALAPPDATA%\PowerMeter`. ولا يتصل البرنامج بالإنترنت إلا مرة في اليوم ليعرف إن صدرت نسخة جديدة، ويُنزّل معها ملفًا صغيرًا يعدّ GitHub مرات تنزيله، فيُعرف به عدد النسخ المستخدمة. ولا يُرسل شيئًا من السجل، ولا رقمًا خاصًا بالجهاز. ويمكن إيقاف ذلك من الإعدادات.
 
 ## التحديث والإزالة
 
@@ -134,7 +134,7 @@ Each program's figure is an estimate: its share of the processor's and graphics 
 
 ## Privacy
 
-Everything stays on your computer, and the record is kept in `%LOCALAPPDATA%\PowerMeter`. The program goes online only once a day, to see whether a new version is out, and sends nothing from the record. This can be switched off in Settings.
+Everything stays on your computer, and the record is kept in `%LOCALAPPDATA%\PowerMeter`. The program goes online only once a day, to see whether a new version is out, and at the same time downloads a tiny file whose downloads GitHub counts, which shows how many copies are in use. It sends nothing from the record, and no number of the computer's own. This can be switched off in Settings.
 
 ## Updating and removing
 
