@@ -27,6 +27,7 @@
 
 - السحب الآن بالواط، وتكلفة اليوم وآخر 7 أيام والشهر، والمتوقع لآخر الشهر.
 - عدّاد وقت لكل جلسة: المدة التي عمل فيها الجهاز منذ تشغيله، أو منذ استيقاظه من سكون أطول من 5 دقائق، وتكلفتها. ومجموع الوقت والجلسات في تقرير الشهر.
+- ساعات الاستخدام: صفحة فيها عمود لكل يوم من آخر 7 أيام أو آخر 30 يومًا، يبيّن مدة عمل الكمبيوتر فيه أثناء تشغيل البرنامج دون وقت السكون، وتحت الأعمدة المعدل اليومي والمجموع.
 - استهلاك المعالج وبطاقة الرسومات، وحرارتهما.
 - أكثر البرامج استهلاكًا: البرنامج الذي يسحب أكثر من غيره الآن، وصفحة لكل البرامج: الآن بالواط، واليوم والشهر بوقت التشغيل والتكلفة.
 - تصدير البرامج إلى Excel: لوحة فيها الأرقام وثلاثة رسوم بيانية، وجداول قابلة للتصفية، لليوم أو لأي شهر.
@@ -35,9 +36,12 @@
 - شريط صغير يبقى فوق كل النوافذ.
 - ملخص لكل يوم ساعة بساعة، وتقرير PDF لكل شهر.
 - تنبيه عندما تبلغ تكلفة اليوم أو الحرارة حدًّا معيّنًا.
+- تذكير بإراحة العينين بعد مدة من الاستخدام المتواصل تُختار في الإعدادات، من 5 إلى 240 دقيقة: يدعو إلى النظر إلى شيء بعيد مدة 20 ثانية، والقيام والحركة قليلًا. وهو متوقف حتى يُفعَّل.
 - معايرة دقيقة: على البطارية للكمبيوتر المحمول، وبمقياس واط على المقبس لأي جهاز.
 
 ![الشريط الصغير](images/strip.png)
+
+![ساعات الاستخدام وتذكير إراحة العينين](images/hours-ar.png)
 
 ## لماذا يستمر العدّاد عند فصل الشاحن؟
 
@@ -59,7 +63,7 @@
 
 ## الخصوصية
 
-يبقى كل شيء على الجهاز، والسجل في المجلد `%LOCALAPPDATA%\PowerMeter`. ولا يتصل البرنامج بالإنترنت إلا مرة في اليوم ليعرف إن صدرت نسخة جديدة، ويُنزّل معها ملفًا صغيرًا يعدّ GitHub مرات تنزيله، فيُعرف به عدد النسخ المستخدمة. ولا يُرسل شيئًا من السجل، ولا رقمًا خاصًا بالجهاز. ويمكن إيقاف ذلك من الإعدادات.
+يبقى كل شيء على الجهاز، والسجل في المجلد `%LOCALAPPDATA%\PowerMeter`. ولا يتصل البرنامج بالإنترنت إلا مرة في اليوم ليعرف إن صدرت نسخة جديدة، ويُنزّل معها ملفًا صغيرًا يعدّ GitHub مرات تنزيله، فيُعرف به عدد النسخ المستخدمة. ولا يُرسل شيئًا من السجل، ولا رقمًا خاصًا بالجهاز. ويمكن إيقاف ذلك من الإعدادات. ولتذكير إراحة العينين لا يسأل البرنامج ويندوز إلا عن الوقت الذي مضى منذ آخر لمسة للفأرة أو لوحة المفاتيح، فلا يعرف ما يُكتب، ولا يسجّل ذلك.
 
 ## التحديث والإزالة
 
@@ -104,6 +108,7 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 
 - The draw right now in watts, the cost today, over the last 7 days and this month, and what the month is heading for.
 - A time counter for each session: how long the machine has been on since it started, or woke from a sleep of more than five minutes, and what that has cost. The month's report adds up the time and the sessions.
+- Hours of use: a page with a column for each of the last 7 or 30 days, showing how long the computer was on with the program running, time asleep left out, and the daily average and total under them.
 - What the processor and graphics card draw, and how hot they are.
 - The programs that draw most: the top one right now, and a page with every program: now in watts, and today and this month with the time each ran and its cost.
 - Export the programs to Excel: a dashboard with the main figures and three charts, and tables with filters, for today or any month.
@@ -112,7 +117,10 @@ Without installing: [PowerMeter.zip](https://github.com/aborezq/PowerMeter/relea
 - A small strip that stays on top of other windows.
 - A summary of each day, hour by hour, and a PDF report for any month.
 - An alert when today's cost or the temperature reaches a limit.
+- A reminder to rest your eyes after a stretch of nonstop use you choose in Settings, 5 to 240 minutes: look at something far away for 20 seconds, and get up and move a little. It is off until you switch it on.
 - Precise calibration: on battery for laptops, and with a plug-in power meter for any computer.
+
+![Hours of use and the eye-rest reminder](images/hours-en.png)
 
 ## Why does the meter go on when the charger comes out?
 
@@ -134,7 +142,7 @@ Each program's figure is an estimate: its share of the processor's and graphics 
 
 ## Privacy
 
-Everything stays on your computer, and the record is kept in `%LOCALAPPDATA%\PowerMeter`. The program goes online only once a day, to see whether a new version is out, and at the same time downloads a tiny file whose downloads GitHub counts, which shows how many copies are in use. It sends nothing from the record, and no number of the computer's own. This can be switched off in Settings.
+Everything stays on your computer, and the record is kept in `%LOCALAPPDATA%\PowerMeter`. The program goes online only once a day, to see whether a new version is out, and at the same time downloads a tiny file whose downloads GitHub counts, which shows how many copies are in use. It sends nothing from the record, and no number of the computer's own. This can be switched off in Settings. For the eye-rest reminder it asks Windows only how long it has been since the mouse or keyboard was last touched, so it never knows what is typed, and it records none of it.
 
 ## Updating and removing
 
